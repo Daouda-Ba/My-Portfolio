@@ -886,3 +886,46 @@ code {
     transform: none;
   }
 }
+
+/* Cartes de projets et détails techniques */
+.featured-grid .project-card {
+  display: flex;
+  min-width: 0;
+}
+
+.featured-grid .project-body {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.featured-grid .tags {
+  margin-bottom: 1.25rem;
+}
+
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: auto;
+  border-top: 1px solid var(--line);
+  padding-top: 1rem;
+}
+
+.project-links summary {
+  cursor: pointer;
+  font-weight: 650;
+  color: var(--accent);
+}
+
+.project-links summary:hover {
+  text-decoration: underline;
+}
+
+.project-links details[open] summary {
+  margin-bottom: 0.75rem;
+}
+
+.contact-card p {
+  overflow-wrap: anywhere;
+}
