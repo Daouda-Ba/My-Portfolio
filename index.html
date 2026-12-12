@@ -82,7 +82,7 @@
               <p>Des articles d’actualité aux bulletins audio en français, anglais et arabe.</p>
             </div>
             <div class="quick-stack" aria-label="Domaines principaux">
-              <span>Python</span><span>SQL</span><span>RAG</span><span>AWS</span>
+              <span>Python</span><span>LLMs</span><span>TTS</span><span>AWS</span>
             </div>
           </aside>
         </div>
@@ -102,7 +102,7 @@
       <section class="section projects" id="projects" aria-labelledby="projects-title">
         <div class="container">
           <div class="section-heading reveal">
-            <p class="section-kicker">Projets sélectionnés</p>
+            <p class="section-kicker">Projets</p>
             <h2 id="projects-title">Du texte à l’image</h2>
           </div>
 
@@ -130,7 +130,7 @@
                 <div class="card-topline"><span class="category">Vision par ordinateur</span></div>
                 <h3>Casques et gilets de sécurité</h3>
                 <p>J’ai entraîné YOLOv8 à repérer les équipements de protection sur des images et des vidéos. Le modèle a obtenu une mAP@50 de <strong>81,5 %</strong> lors de l’évaluation du projet.</p>
-                <div class="tags"><span>YOLOv8</span><span>OpenCV</span></div>
+                <div class="tags"><span>YOLOv8</span><span>OpenCV</span><span>Roboflow</span></div>
                 <div class="project-links"><a href="https://github.com/Daouda-Ba/Detection-des-equipements-de-securite" class="text-link">Code source ↗</a></div>
               </div>
             </article>
@@ -139,8 +139,8 @@
                 <div class="card-topline"><span class="category">Recherche sémantique</span></div>
                 <h3>MauriBooks</h3>
                 <p>Quels livres d’un auteur sont les mieux notés ? Mon application permet de filtrer un catalogue et d’interroger ses métadonnées en langage naturel. Les réponses portent sur les fiches des ouvrages.</p>
-                <div class="tags"><span>FastAPI</span><span>Streamlit</span><span>FAISS</span></div>
-                <div class="project-links"><a href="https://github.com/Daouda-Ba/Books_Project_API" class="text-link">API ↗</a> <a href="https://github.com/Daouda-Ba/Books_Project_Streamlit" class="text-link">Application ↗</a></div>
+                <div class="tags"><span>FastAPI</span><span>Streamlit</span><span>FAISS</span><span>HuggingFace</span></div>
+                <div class="project-links"><a href="https://github.com/Daouda-Ba/Books_Project_API" class="text-link">API ↗</a> <a href="https://pypi.org/project/mauribooks" class="text-link">SDK Python ↗</a> <a href="https://github.com/Daouda-Ba/Books_Project_Streamlit" class="text-link">Application ↗</a></div>
               </div>
             </article>
             <article class="project-card reveal">
@@ -148,7 +148,7 @@
                 <div class="card-topline"><span class="category">Reconnaissance de texte</span></div>
                 <h3>Lire les plaques mauritaniennes</h3>
                 <p>J’ai relié deux étapes dans une application Streamlit. YOLOv8 localise la plaque dans l’image, puis PaddleOCR en extrait les caractères.</p>
-                <div class="tags"><span>YOLOv8</span><span>PaddleOCR</span></div>
+                <div class="tags"><span>Roboflow</span><span>YOLOv8</span><span>PaddleOCR</span></div>
                 <div class="project-links"><a href="https://github.com/Daouda-Ba/Mauritanian-licence-plate-detection" class="text-link">Code source ↗</a></div>
               </div>
             </article>
@@ -175,18 +175,18 @@
           <div class="skills-grid">
             <article class="skill-card reveal">
               <h3>Computer Vision & OCR</h3>
-              <p>Détection, suivi, traitement image/vidéo et extraction de texte.</p>
-              <div class="tags"><span>YOLOv8</span><span>OpenCV</span><span>PaddleOCR</span></div>
+              <p>Détection, suivi, traitement image/vidéo, annotation et extraction de texte.</p>
+              <div class="tags"><span>YOLOv8</span><span>OpenCV</span><span>Roboflow</span><span>PaddleOCR</span></div>
             </article>
             <article class="skill-card reveal">
               <h3>Machine Learning & Data</h3>
               <p>Préparation, modélisation, évaluation et visualisation de données.</p>
-              <div class="tags"><span>Python</span><span>Pandas</span><span>NumPy</span><span>Scikit-learn</span><span>XGBoost</span><span>LightGBM</span><span>SQL</span></div>
+              <div class="tags"><span>Python</span><span>Pandas</span><span>NumPy</span><span>Scikit-learn</span><span>XGBoost</span><span>TensorFlow</span><span>Seaborn</span><span>Matplotlib</span></div>
             </article>
             <article class="skill-card reveal">
               <h3>Cloud et MLOps</h3>
-              <p>Applications IA, APIs, tracking, conteneurisation et monitoring.</p>
-              <div class="tags"><span>FastAPI</span><span>Docker</span><span>AWS Lambda</span><span>S3</span><span>DynamoDB</span><span>Git/GitHub</span><span>Streamlit</span><span>Gradio</span></div>
+              <p>Applications IA, APIs, conteneurisation et monitoring.</p>
+              <div class="tags"><span>FastAPI</span><span>Docker</span><span>AWS Lambda</span><span>S3</span><span>DynamoDB</span><span>Git/GitHub</span><span>Streamlit</span></div>
             </article>
             <article class="skill-card reveal">
               <h3>Données et IA générative</h3>
@@ -234,7 +234,7 @@
               <span class="category">MLOps · Régression</span>
               <h3>Estimation immobilière · Ames Housing</h3>
               <p>Pipeline de prédiction de prix de maisons avec préparation des données, entraînement, suivi des modèles et tests.</p>
-              <div class="mini-tags"><span>Scikit-learn</span><span>AWS Lambda</span><span>S3</span><span>DynamoDB</span><span>FastAPI</span><span>Docker</span></div>
+              <div class="mini-tags"><span>Scikit-learn</span><span>XGBoost</span><span>seaborn</span><span>Streamlit</span><span>FastAPI</span></div>
             </article>
           </div>
         </div>
@@ -251,7 +251,7 @@
             <article class="timeline-item reveal">
               <span class="period">Oct. 2025 – Mars 2026</span>
               <h3>Guumel Inc.</h3>
-              <p class="timeline-role">Stage en intelligence artificielle · Lazim-News</p>
+              <p class="timeline-role">Stage en Intelligence Artificielle</p>
               <p>J’ai automatisé la collecte et le nettoyage d’articles sur AWS, puis intégré des modèles de langage pour les traduire et les résumer en trois langues.</p>
               <p>J’ai travaillé sur la synthèse vocale et la diffusion des bulletins via WhatsApp. J’ai également contribué à l’application web et à l’API de gestion des abonnements.</p>
             </article>
@@ -285,7 +285,7 @@
             </article>
             <article class="education-card reveal">
               <span class="period">Nov. 2024 – Juil. 2026</span>
-              <h3>Master Machine Learning &amp; Data Science</h3>
+              <h3>Master Data Science</h3>
               <p>Université de Nouakchott</p>
               <strong>Enseignements terminés en juillet 2026. Soutenance du mémoire à venir.</strong>
             </article>
